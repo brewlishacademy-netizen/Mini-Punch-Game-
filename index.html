@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mini Punch Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1 class="title">Yumrugla uzumi gozumi 👊</h1>
+
+    <div id="stage" class="stage">
+      <img id="me" class="me" src="assets/img/me.jpg" alt="me" draggable="false" />
+      <div id="fxLayer" class="fx-layer" aria-hidden="true"></div>
+    </div>
+
+    <div class="panel">
+      <div id="msg" class="msg">Basla: gotbas eleginen. 👊</div>
+
+      <div class="stats">
+        <span>Hits: <b id="hits">0</b></span>
+        <button id="reset" class="btn" type="button">Reset</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
